@@ -1,0 +1,10 @@
+.box { padding: var(--space-6); border: 1px dashed var(--rule-strong); border-radius: var(--radius-m); background: var(--panel); }
+.title { margin: 0 0 var(--space-2); font-weight: 600; }
+.text { margin: 0; color: var(--ink-muted); font-size: var(--text-s); max-width: var(--measure); }
+.retry { margin-top: var(--space-4); font: inherit; font-size: var(--text-s); font-weight: 600; padding: var(--space-2) var(--space-4); border: 1px solid var(--ink); border-radius: var(--radius-s); background: var(--panel); color: var(--ink); cursor: pointer; }
+.retry:hover { background: var(--ink); color: var(--panel); }
+.skeleton { display: grid; gap: var(--space-2); margin-bottom: var(--space-4); }
+.skeleton span { display: block; height: 12px; border-radius: var(--radius-s); background: var(--rule); animation: pulse 1.2s ease-in-out infinite; }
+.skeleton span:nth-child(2) { width: 70%; }
+.skeleton span:nth-child(3) { width: 45%; }
+@keyframes pulse { 50% { opacity: 0.45; } }

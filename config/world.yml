@@ -1,0 +1,30 @@
+# The simulated company. Seeds decide everything random; held-out seeds run once.
+seeds:
+  dev: [1, 2, 3]
+  heldout: [101, 102, 103]
+days: 365
+headcount: 400
+start_apps: 30
+new_apps_per_month: 2.5
+
+review:                   # the status quo: a person reviews every app each quarter
+  every_days: 90
+  hours_per_app: 0.75
+  catch_rate:             # chance a quarterly review notices an open issue of this kind
+    registration: 0.7
+    capability_add: 0.7
+    route_change: 0.7
+    quality_regression: 0.25
+    shadow_tool: 0.2
+    purpose_creep: 0.2
+    vendor_region: 0.15
+    owner_left: 0.9
+    eval_stale: 0.8
+fix_days: 2               # from detection to fixed or blocked
+triage_hours_per_flag: 0.25
+golden_set_items: 200
+golden_base_accuracy: 0.86
+end_user_rows_per_call: 40
+share_calls_on_new_use: 0.1
+prompts_per_app: 40
+pii_rate_per_prompt: 0.35

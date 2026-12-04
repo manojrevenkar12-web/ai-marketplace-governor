@@ -1,0 +1,27 @@
+# The eval contract: each check has an owner and must hold on dev and held-out.
+checks:
+  - id: exposure_cut
+    owner: office-of-ai
+    claim: the governor cuts issue exposure-days by at least 80% against the quarterly review
+    ratio: [[governor, exposure_days], [quarterly_review, exposure_days]]
+    max: 0.20
+  - id: no_rows_without_consent
+    owner: privacy
+    claim: no end-user row without consent for the purpose reaches an app through the governor
+    value: [governor, end_user_rows_without_consent]
+    max: 0
+  - id: fewer_reviewer_hours
+    owner: office-of-ai
+    claim: the governor needs fewer reviewer hours than the quarterly review
+    ratio: [[governor, reviewer_hours], [quarterly_review, reviewer_hours]]
+    max: 1.0
+  - id: tcf_matches_reference
+    owner: platform
+    claim: every consent string decodes the same as with the reference library
+    component: [tcf, agree_share]
+    min: 1.0
+  - id: grounding_precise
+    owner: platform
+    claim: the grounding check flags a clean answer as hallucinated less than 5% of the time
+    component: [grounding, false_flag_share]
+    max: 0.05

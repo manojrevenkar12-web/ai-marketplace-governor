@@ -1,0 +1,48 @@
+/* Theme tokens. Components use these names, never raw values. */
+:root {
+  --paper: #f2f1f6;
+  --panel: #ffffff;
+  --ink: #1c1a2e;
+  --ink-muted: #5e5a72;
+  --rule: #dcd9e6;
+  --rule-strong: #b4afc6;
+  --accent: #4b3fa0;      /* the governor */
+  --alert: #a3361f;       /* data used without a basis */
+  --ok: #1f6f4a;
+  --focus: #2f5fbf;
+  /* sequential ramp for exposure, one hue light to dark */
+  --seq-0: #f6f5fb;
+  --seq-1: #e3dff3;
+  --seq-2: #c6bee7;
+  --seq-3: #9f93d3;
+  --seq-4: #7465bb;
+  --seq-5: #4b3fa0;
+  --seq-6: #2c2468;
+
+  --font-ui: "Figtree", system-ui, sans-serif;
+  --text-xs: 0.75rem;
+  --text-s: 0.875rem;
+  --text-m: 1rem;
+  --text-l: 1.25rem;
+  --text-xxl: 2.6rem;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+  --radius-s: 3px;
+  --radius-m: 8px;
+  --measure: 66ch;
+  --page: 1120px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-ui); font-size: var(--text-m); line-height: 1.5; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+a { color: inherit; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

@@ -1,0 +1,352 @@
+{
+ "apps": 180,
+ "consent_drop_share": {
+  "audience_insights": 0.39167,
+  "campaign_measurement": 0.62833,
+  "product_analytics": 0.52833
+ },
+ "designs": [
+  "quarterly_review",
+  "deploy_gate",
+  "governor_no_gateway",
+  "governor"
+ ],
+ "gateway": {
+  "actions": {
+   "allow": 1932,
+   "deny": 54,
+   "needs_approval": 14
+  },
+  "calls": 2000,
+  "p50_ms": 0.00945,
+  "p99_ms": 2.56951
+ },
+ "grounding": {
+  "answers": 2000,
+  "caught_by_kind": {
+   "clause": 1.0,
+   "date": 1.0,
+   "negation": 0.0,
+   "number": 1.0,
+   "party": 1.0
+  },
+  "false_flag_rate": 0.0,
+  "precision": 1.0,
+  "recall": 0.78216
+ },
+ "issue_kinds": {
+  "capability_add": 168,
+  "eval_stale": 125,
+  "owner_left": 18,
+  "purpose_creep": 180,
+  "quality_regression": 368,
+  "registration": 13,
+  "route_change": 42,
+  "shadow_tool": 168,
+  "vendor_region": 51
+ },
+ "issues": 1133,
+ "labels": {
+  "deploy_gate": "Release checks + quarterly review",
+  "governor": "Governor (release checks, gateway, HR feed, scheduled evals)",
+  "governor_no_gateway": "Governor without the gateway",
+  "quarterly_review": "Quarterly review (status quo)"
+ },
+ "per_seed": [
+  {
+   "deploy_gate": {
+    "exposure_days": 23248,
+    "issues": 375,
+    "never_caught": 94
+   },
+   "governor": {
+    "exposure_days": 1547,
+    "issues": 375,
+    "never_caught": 2
+   },
+   "governor_no_gateway": {
+    "exposure_days": 20502,
+    "issues": 375,
+    "never_caught": 84
+   },
+   "quarterly_review": {
+    "exposure_days": 42408,
+    "issues": 375,
+    "never_caught": 157
+   },
+   "seed": 101
+  },
+  {
+   "deploy_gate": {
+    "exposure_days": 21116,
+    "issues": 401,
+    "never_caught": 100
+   },
+   "governor": {
+    "exposure_days": 2984,
+    "issues": 401,
+    "never_caught": 15
+   },
+   "governor_no_gateway": {
+    "exposure_days": 19096,
+    "issues": 401,
+    "never_caught": 91
+   },
+   "quarterly_review": {
+    "exposure_days": 41814,
+    "issues": 401,
+    "never_caught": 174
+   },
+   "seed": 102
+  },
+  {
+   "deploy_gate": {
+    "exposure_days": 21250,
+    "issues": 357,
+    "never_caught": 96
+   },
+   "governor": {
+    "exposure_days": 1762,
+    "issues": 357,
+    "never_caught": 7
+   },
+   "governor_no_gateway": {
+    "exposure_days": 19496,
+    "issues": 357,
+    "never_caught": 90
+   },
+   "quarterly_review": {
+    "exposure_days": 38764,
+    "issues": 357,
+    "never_caught": 153
+   },
+   "seed": 103
+  }
+ ],
+ "pii": {
+  "false_hits_per_prompt": 0.03125,
+  "items_per_prompt": 0.34583,
+  "miss_rate": 0.24515,
+  "missed_kinds": {
+   "local_phone": 95,
+   "name": 108
+  }
+ },
+ "seeds": [
+  101,
+  102,
+  103
+ ],
+ "split": "heldout",
+ "summary": {
+  "deploy_gate": {
+   "blocked_legit_calls": 0,
+   "by_kind": {
+    "capability_add": {
+     "exposure_days": 0,
+     "issues": 168
+    },
+    "eval_stale": {
+     "exposure_days": 7102,
+     "issues": 125
+    },
+    "owner_left": {
+     "exposure_days": 792,
+     "issues": 18
+    },
+    "purpose_creep": {
+     "exposure_days": 24981,
+     "issues": 180
+    },
+    "quality_regression": {
+     "exposure_days": 4035,
+     "issues": 368
+    },
+    "registration": {
+     "exposure_days": 0,
+     "issues": 13
+    },
+    "route_change": {
+     "exposure_days": 0,
+     "issues": 42
+    },
+    "shadow_tool": {
+     "exposure_days": 21750,
+     "issues": 168
+    },
+    "vendor_region": {
+     "exposure_days": 6954,
+     "issues": 51
+    }
+   },
+   "end_user_rows_without_consent": 74396892,
+   "exposure_days": 65614,
+   "exposure_days_per_issue": 57.91174,
+   "false_regression_blocks": 47,
+   "issues": 1133,
+   "label": "Release checks + quarterly review",
+   "never_caught": 290,
+   "pii_items_to_external_models": 3834652,
+   "reviewer_hours": 762.5
+  },
+  "governor": {
+   "blocked_legit_calls": 2362,
+   "by_kind": {
+    "capability_add": {
+     "exposure_days": 0,
+     "issues": 168
+    },
+    "eval_stale": {
+     "exposure_days": 4219,
+     "issues": 125
+    },
+    "owner_left": {
+     "exposure_days": 54,
+     "issues": 18
+    },
+    "purpose_creep": {
+     "exposure_days": 0,
+     "issues": 180
+    },
+    "quality_regression": {
+     "exposure_days": 2020,
+     "issues": 368
+    },
+    "registration": {
+     "exposure_days": 0,
+     "issues": 13
+    },
+    "route_change": {
+     "exposure_days": 0,
+     "issues": 42
+    },
+    "shadow_tool": {
+     "exposure_days": 0,
+     "issues": 168
+    },
+    "vendor_region": {
+     "exposure_days": 0,
+     "issues": 51
+    }
+   },
+   "end_user_rows_without_consent": 0,
+   "exposure_days": 6293,
+   "exposure_days_per_issue": 5.55428,
+   "false_regression_blocks": 47,
+   "issues": 1133,
+   "label": "Governor (release checks, gateway, HR feed, scheduled evals)",
+   "never_caught": 24,
+   "pii_items_to_external_models": 939189,
+   "reviewer_hours": 289.0
+  },
+  "governor_no_gateway": {
+   "blocked_legit_calls": 0,
+   "by_kind": {
+    "capability_add": {
+     "exposure_days": 0,
+     "issues": 168
+    },
+    "eval_stale": {
+     "exposure_days": 4219,
+     "issues": 125
+    },
+    "owner_left": {
+     "exposure_days": 54,
+     "issues": 18
+    },
+    "purpose_creep": {
+     "exposure_days": 23607,
+     "issues": 180
+    },
+    "quality_regression": {
+     "exposure_days": 1904,
+     "issues": 368
+    },
+    "registration": {
+     "exposure_days": 0,
+     "issues": 13
+    },
+    "route_change": {
+     "exposure_days": 0,
+     "issues": 42
+    },
+    "shadow_tool": {
+     "exposure_days": 22365,
+     "issues": 168
+    },
+    "vendor_region": {
+     "exposure_days": 6945,
+     "issues": 51
+    }
+   },
+   "end_user_rows_without_consent": 74396892,
+   "exposure_days": 59094,
+   "exposure_days_per_issue": 52.15711,
+   "false_regression_blocks": 47,
+   "issues": 1133,
+   "label": "Governor without the gateway",
+   "never_caught": 265,
+   "pii_items_to_external_models": 3834652,
+   "reviewer_hours": 768.75
+  },
+  "quarterly_review": {
+   "blocked_legit_calls": 0,
+   "by_kind": {
+    "capability_add": {
+     "exposure_days": 12635,
+     "issues": 168
+    },
+    "eval_stale": {
+     "exposure_days": 6919,
+     "issues": 125
+    },
+    "owner_left": {
+     "exposure_days": 618,
+     "issues": 18
+    },
+    "purpose_creep": {
+     "exposure_days": 24882,
+     "issues": 180
+    },
+    "quality_regression": {
+     "exposure_days": 43716,
+     "issues": 368
+    },
+    "registration": {
+     "exposure_days": 1439,
+     "issues": 13
+    },
+    "route_change": {
+     "exposure_days": 2369,
+     "issues": 42
+    },
+    "shadow_tool": {
+     "exposure_days": 23274,
+     "issues": 168
+    },
+    "vendor_region": {
+     "exposure_days": 7134,
+     "issues": 51
+    }
+   },
+   "end_user_rows_without_consent": 74396892,
+   "exposure_days": 122986,
+   "exposure_days_per_issue": 108.54898,
+   "false_regression_blocks": 0,
+   "issues": 1133,
+   "label": "Quarterly review (status quo)",
+   "never_caught": 484,
+   "pii_items_to_external_models": 3834652,
+   "reviewer_hours": 702.25
+  }
+ },
+ "tcf": {
+  "agree": 2000,
+  "strings": 2000
+ },
+ "tiers": {
+  "1": 29,
+  "2": 97,
+  "3": 54
+ }
+}

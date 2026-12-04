@@ -1,0 +1,5 @@
+.tabs { display: flex; gap: var(--space-5); border-bottom: 1px solid var(--rule); margin: var(--space-7) 0 var(--space-5); overflow-x: auto; }
+.tab { position: relative; font: inherit; font-weight: 600; font-size: var(--text-m); color: var(--ink-muted); background: none; border: 0; padding: var(--space-3) 0; cursor: pointer; white-space: nowrap; }
+.tab[aria-selected="true"] { color: var(--ink); }
+.tab:hover { color: var(--ink); }
+.underline { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--ink); }

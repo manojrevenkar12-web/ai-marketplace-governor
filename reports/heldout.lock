@@ -1,0 +1,23 @@
+{
+  "locked_at": "2026-12-04T14:48:24+00:00",
+  "report": "48d7eca82ec854748ac0d3a5c7949c4e90ef3d12ab4b63865c24767e3dbf0f65",
+  "decision_files": {
+    "config/governance.yml": "b07f5d85031bc239b079e2c343d5dcd4e413991e19d890d8b5dfcecd0def6a6c",
+    "config/world.yml": "12ff7b05645ac07e5f3140f39b84aed37dbf1cec2c78f8e71433736b7012c8d3",
+    "config/evals.yml": "827e1bdf8014b69199d6667ed534e3a6a5179f3d800dd21aa4d79e394f3640da",
+    "src/governor/core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/governor/core/gateway.py": "ef6147da06902d0efc6c92bd561a1fb0e612210f859fb0e7668561029c7270fc",
+    "src/governor/core/grounding.py": "41128a9142618c1046070b894543b82d6d97c904d4f55f1e3f78e6328becc771",
+    "src/governor/core/manifest.py": "7a422fa5fb15ad71aa8f7514da7ad89a52dceaf67e1e1b9e59149e7efbd43d42",
+    "src/governor/core/mcp_hub.py": "569812aa94e3a473c97fefe98da3fbbecfe71cb0375adec446c6fb13fcd93588",
+    "src/governor/core/pii.py": "8a7537465981f5eee74558415345c8dcf10b4b10b861acdbcc85de649c440454",
+    "src/governor/core/registry.py": "b4c0d0f76326df5eb60d07c94f464e75f147af024a02027fb0c37ecc3d7f9e75",
+    "src/governor/core/tcf.py": "d381e35f974b4b2e139664c91a9595e7cb8fbe1ab9d26a3b564156c84096aed0",
+    "src/governor/world/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/governor/world/answers.py": "583ad6a955c57908544a31a1439e250d6d40caa33a2e76fe9df961e8d77b28cd",
+    "src/governor/world/company.py": "42ac9d075acda69fab7cdf591449ca2b754d21fbf38361a97d35b0ebc0d5584b",
+    "src/governor/world/prompts.py": "b3fbf5289b05723ad3a4d3c1db52017c8119023eb051bd44a1d6f69373185ef7",
+    "src/governor/lab/sim.py": "9bde31cee99ffc366e054146fb5d14110d310ef519dd582c960e3bda50e3db6e",
+    "src/governor/lab/study.py": "e8996defb51b6aab3db3c90c8d66770706dd5600b8ef916bf9c35e65273d9ae4"
+  }
+}

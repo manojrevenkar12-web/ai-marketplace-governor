@@ -1,0 +1,26 @@
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: var(--space-7); }
+.h { font-size: var(--text-l); margin: 0 0 var(--space-2); }
+.lead { margin: 0 0 var(--space-4); color: var(--ink-muted); max-width: var(--measure); }
+.note { margin: var(--space-4) 0 0; color: var(--ink-muted); font-size: var(--text-s); max-width: var(--measure); }
+.bars { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); font-size: var(--text-s); }
+.bars li { display: grid; grid-template-columns: minmax(150px, 1.2fr) 1fr 5ch; gap: var(--space-3); align-items: center; }
+.track { height: 10px; background: var(--rule); border-radius: 0 4px 4px 0; overflow: hidden; }
+.barAlert, .barOk { display: block; height: 100%; border-radius: 0 4px 4px 0; }
+.barAlert { background: var(--alert); }
+.barOk { background: var(--ok); }
+.n { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.table { width: 100%; border-collapse: collapse; font-size: var(--text-s); background: var(--panel); }
+.table th, .table td { padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--rule); text-align: left; }
+.table thead th { color: var(--ink-muted); font-weight: 600; border-bottom-color: var(--rule-strong); }
+.r { text-align: right !important; font-variant-numeric: tabular-nums; }
+.facts { display: grid; gap: var(--space-3); margin: 0; }
+.facts dt { color: var(--ink-muted); font-size: var(--text-s); }
+.facts dd { margin: 0; font-size: var(--text-l); font-weight: 800; font-variant-numeric: tabular-nums; }
+.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); font-size: var(--text-s); max-width: 900px; }
+.checks li { display: grid; grid-template-columns: 7ch 1fr auto; gap: var(--space-4); padding: var(--space-3) var(--space-4); background: var(--panel); border-left: 3px solid; }
+.pass { border-color: var(--ok) !important; }
+.fail { border-color: var(--alert) !important; }
+.state { font-weight: 700; }
+.pass .state { color: var(--ok); }
+.fail .state { color: var(--alert); }
+.owner { color: var(--ink-muted); }

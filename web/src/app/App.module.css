@@ -1,0 +1,6 @@
+.page { max-width: var(--page); margin: 0 auto; padding: var(--space-7) var(--space-5) var(--space-8); }
+.name { margin: 0 0 var(--space-3); font-weight: 600; color: var(--accent); }
+.title { margin: 0; font-size: clamp(1.9rem, 4vw, var(--text-xxl)); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; max-width: 20ch; }
+.lead { font-size: var(--text-l); line-height: 1.45; max-width: 62ch; margin: var(--space-4) 0 var(--space-6); }
+.footer { margin-top: var(--space-8); padding-top: var(--space-4); border-top: 1px solid var(--rule); font-size: var(--text-xs); color: var(--ink-muted); }
+@media (max-width: 640px) { .lead { font-size: var(--text-m); } }

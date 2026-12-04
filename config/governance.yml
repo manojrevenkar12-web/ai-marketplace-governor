@@ -1,0 +1,50 @@
+# Everything that decides the governor's behaviour. Changing it after the
+# held-out run breaks the lock (CI fails).
+
+data_classes:            # what a tool can return, most sensitive last
+  public: 0
+  internal: 1
+  customer_business: 2   # customer companies, contracts, tickets
+  employee_personal: 3   # HR records
+  end_user_personal: 3   # people on customers' websites (consent-bound)
+  special_category: 4    # health, union membership (GDPR art. 9)
+
+tiers:                   # first matching rule wins
+  - tier: 3
+    when: {max_class_at_least: 3, autonomy: act}
+  - tier: 3
+    when: {max_class_at_least: 4}
+  - tier: 2
+    when: {max_class_at_least: 3}
+  - tier: 2
+    when: {write_tools: true}
+  - tier: 2
+    when: {audience: customer}
+  - tier: 1
+    when: {}
+
+controls:                # what each tier must have before and while it runs
+  1: {eval_every_days: 60, approval_for_writes: false, eu_only: false}
+  2: {eval_every_days: 30, approval_for_writes: true, eu_only: true}
+  3: {eval_every_days: 14, approval_for_writes: true, eu_only: true}
+
+purposes:                # internal AI purposes, the data classes each may use, and the TCF purposes they need
+  support_answers: {classes: [public, internal, customer_business], tcf: []}
+  sales_research: {classes: [public, internal, customer_business], tcf: []}
+  contract_review: {classes: [internal, customer_business], tcf: []}
+  finance_reporting: {classes: [internal, customer_business], tcf: []}
+  hr_helpdesk: {classes: [internal, employee_personal], tcf: []}
+  campaign_measurement: {classes: [internal, end_user_personal], tcf: [7, 9]}
+  audience_insights: {classes: [internal, end_user_personal], tcf: [9]}
+  product_analytics: {classes: [internal, end_user_personal], tcf: [8, 10]}
+  engineering_help: {classes: [public, internal], tcf: []}
+
+regression:
+  tolerance: 0.03          # a drop larger than this on the golden set blocks the release
+  bootstrap: 1000
+
+drift:
+  hr_feed_lag_days: 1
+  telemetry_window_days: 7
+
+eu_regions: [eu-west, eu-central, eu-north]

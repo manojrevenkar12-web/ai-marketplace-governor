@@ -1,0 +1,13 @@
+.figure { margin: 0; }
+.scroll { overflow-x: auto; }
+.table { width: 100%; min-width: 760px; border-collapse: separate; border-spacing: 3px; font-size: var(--text-s); }
+.caption { caption-side: bottom; text-align: left; color: var(--ink-muted); font-size: var(--text-xs); padding-top: var(--space-3); }
+.kindHead, .kind { text-align: left; font-weight: 600; padding: var(--space-2) var(--space-3) var(--space-2) 0; }
+.kindHead { color: var(--ink-muted); }
+.design, .designStrong { text-align: right; padding: var(--space-2) var(--space-3); color: var(--ink-muted); font-weight: 600; vertical-align: bottom; }
+.designStrong { color: var(--accent); font-weight: 800; }
+.num { text-align: right; padding: var(--space-2) var(--space-3); color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+.cell { text-align: right; padding: var(--space-3); border-radius: var(--radius-s); font-variant-numeric: tabular-nums; font-weight: 600; color: var(--ink); }
+.light { color: var(--panel); }
+.total { text-align: right; padding: var(--space-3); font-weight: 800; font-variant-numeric: tabular-nums; border-top: 2px solid var(--ink); }
+.totalStrong { color: var(--accent); }
